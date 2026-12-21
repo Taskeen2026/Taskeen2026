@@ -21,17 +21,6 @@ I'm a passionate and motivated beginner web developer who loves turning creative
 
 For me, development is not just about writing code; it's about solving problems, creating meaningful digital experiences, and continuously discovering new ways to make things better.
 
-### 🌐 About Me
-
-- 💻 I enjoy building and designing modern, responsive, and user-friendly websites.
-- 🎨 I love experimenting with website layouts, colors, typography, and creative designs.
-- 🌱 I'm continuously learning and improving my skills in **HTML, CSS, JavaScript, TypeScript, WordPress, Python, and Node.js**.
-- 🧪 I'm interested in **Quality Assurance (QA), Software Testing, API Testing, and Playwright Automation**.
-- 🛠️ I enjoy working on practical projects to strengthen my programming and problem-solving skills.
-- 🔍 I love exploring how websites and applications work behind the scenes.
-- 📚 I believe in continuous learning, consistency, and improving a little every day.
-- 🚀 My goal is to become a skilled developer who can create high-quality websites and reliable applications.
-
 ### 💻 My Technical Skills
 
 **Frontend Development**
