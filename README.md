@@ -68,7 +68,8 @@ I'm currently focused on improving my development skills, understanding software
 
 I know that becoming a great developer takes time, patience, and practice. Every project teaches me something new, every challenge makes me stronger, and every mistake gives me an opportunity to improve.
 
-### 🎯 My Goals
+### 🎯 My Goals![Uploading image.png…]()
+
 
 - Become a confident and professional web developer.
 - Build creative, responsive, and user-friendly websites.
