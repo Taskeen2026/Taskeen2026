@@ -1,144 +1,173 @@
-<div align="left">
+<div align="center">
 
-# Hi, I'm Taskeen 👋
+# TASKEEN FATIMA
 
-**Beginner Web Developer | Frontend · Backend · QA & API Testing**
+### Web Developer | Python Developer | Aspiring QA Engineer
 
-<!-- Replace the YOUR_... placeholders below with your real links, or delete any badge you don't need -->
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-6C63FF?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-6C63FF?style=flat-square&logo=gmail&logoColor=white" /></a>
+**Creating • Learning • Innovating**
 
 </div>
 
 ---
 
-## About Me
+## ABOUT ME
 
+<table>
+<tr>
+<td>
 
-### 💻 Beginner Web Developer | Python Developer | Aspiring QA Engineer
+I'm an enthusiastic and motivated beginner developer with a strong interest in web development, Python programming, and software quality assurance.
 
-I'm a passionate and motivated beginner web developer who loves turning creative ideas into beautiful, functional, and user-friendly websites. I enjoy exploring new technologies, learning modern development tools, and improving my skills through hands-on projects.
+I enjoy creating modern, responsive, and user-friendly websites, developing practical applications, and exploring new technologies. I believe that development is more than writing code; it is about creativity, problem-solving, and building meaningful digital experiences.
 
-For me, development is not just about writing code; it's about solving problems, creating meaningful digital experiences, and continuously discovering new ways to make things better.
+I'm continuously working on improving my technical knowledge through hands-on projects, experimentation, and consistent learning.
 
-### 💻 My Technical Skills
+</td>
+</tr>
+</table>
 
-**Frontend Development**
+## TECHNICAL SKILLS
+
+<table>
+<tr>
+<td width="50%">
+
+### FRONTEND DEVELOPMENT
+
 - HTML5
 - CSS3
 - JavaScript
 - TypeScript
 
-**Backend Development**
-- Node.js
+</td>
+<td width="50%">
+
+### BACKEND DEVELOPMENT
+
 - Python
+- Node.js
+- Database Fundamentals
 
-**CMS & Website Development**
+</td>
+</tr>
+<tr>
+<td>
+
+### WEBSITE DEVELOPMENT
+
 - WordPress
+- Responsive Web Design
+- Website Customization
 
-**Testing & Automation**
-- Quality Assurance (QA)
+</td>
+<td>
+
+### QUALITY ASSURANCE
+
 - Manual Testing
+- Software Testing
 - API Testing
 - Playwright Automation
 
-### 🧰 What I Enjoy Doing
+</td>
+</tr>
+</table>
 
-- Creating attractive and responsive website designs.
-- Developing small Python applications and GUI projects.
-- Exploring new web development technologies.
-- Finding and fixing bugs in applications.
-- Practicing software testing and automation.
-- Learning through real-world projects and coding challenges.
-
-### 🌱 My Learning Journey
-
-I'm currently focused on improving my development skills, understanding software testing, and building projects that help me grow as a developer.
-
-I know that becoming a great developer takes time, patience, and practice. Every project teaches me something new, every challenge makes me stronger, and every mistake gives me an opportunity to improve.
-
-### 🎯 My Goals![Uploading image.png…]()
-![Uploading image.png…]()
-
-
-- Become a confident and professional web developer.
-- Build creative, responsive, and user-friendly websites.
-- Improve my Python and JavaScript programming skills.
-- Gain practical experience in QA and automation testing.
-- Learn modern development tools and technologies.
-- Contribute to open-source projects and collaborate with other developers.
-
-### 💬 Let's Connect!
-
-I believe that learning becomes more meaningful when we share knowledge, exchange ideas, and grow together.
-
-I'm always happy to connect with fellow developers, explore new opportunities, and learn something new.
-
-**"Dream big, keep learning, stay consistent, and turn your ideas into reality."** ✨
-
----
-
-⭐ Thanks for visiting my GitHub profile! Feel free to explore my repositories and follow my learning journey.
----
-
-## Tech Stack
+## TOOLS & TECHNOLOGIES
 
 <div align="center">
 
-**Web Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-
-**Backend**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Backend](https://img.shields.io/badge/Backend-6C63FF?style=for-the-badge)
-
-**Testing & QA**
-
-![QA](https://img.shields.io/badge/QA-6C63FF?style=for-the-badge)
-![API Testing](https://img.shields.io/badge/API%20Testing-FF6C37?style=for-the-badge)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-
-**Productivity**
-
-![Google Apps](https://img.shields.io/badge/Google%20Apps-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-D83B01?style=for-the-badge)
-
-**AI Tools**
-
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,nodejs,wordpress,vscode,git,github,postman,playwright" />
 
 </div>
 
----
+## WHAT I ENJOY
 
-## What I'm Working On
+<table>
+<tr>
+<td align="center" width="33%">
 
-| Area | Details |
-|------|---------|
-| **Frontend** | HTML, CSS, JavaScript, TypeScript · Clean layouts and smooth user experience |
-| **WordPress** | Building and customizing websites |
-| **Backend** | Python, Node.js · Learning to build the logic behind websites |
-| **QA & Testing** | Manual QA, API testing, browser automation with Playwright |
-| **Productivity** | Google Apps, Microsoft Office |
-| **AI Tools** | Claude, Gemini, ChatGPT to learn faster and work smarter |
+### Web Development
 
----
+Designing attractive websites and creating smooth user experiences.
 
-## My Learning Philosophy
+</td>
+<td align="center" width="33%">
 
-I believe that learning takes time, and I'm always excited to improve my skills and become a better developer. Every small project is a step forward. 💪
+### Python Programming
 
----
+Building useful applications and exploring desktop GUI development.
+
+</td>
+<td align="center" width="33%">
+
+### Software Testing
+
+Finding bugs, testing functionality, and exploring automation.
+
+</td>
+</tr>
+</table>
+
+## CURRENTLY LEARNING
+
+<table>
+<tr>
+<td>
+
+- Improving frontend development and responsive design.
+- Strengthening Python and JavaScript programming.
+- Exploring backend development with Node.js.
+- Practicing WordPress website customization.
+- Learning software testing and API testing.
+- Exploring Playwright automation.
+- Building practical projects to improve problem-solving skills.
+
+</td>
+</tr>
+</table>
+
+## MY GOALS
+
+| Area | Goal |
+|---|---|
+| Web Development | Become a skilled and confident web developer. |
+| Python | Build practical and efficient applications. |
+| Backend Development | Understand application logic and databases. |
+| Quality Assurance | Develop strong software testing skills. |
+| Automation | Gain practical experience with Playwright. |
+| Open Source | Learn collaboration and contribute to projects. |
+
+## MY DEVELOPMENT JOURNEY
 
 <div align="center">
-  <sub>Thanks for visiting my GitHub profile! ⭐</sub>
+
+**Learn with curiosity. Build with creativity. Grow with consistency.**
+
+</div>
+
+Every project is an opportunity to discover something new. I believe in continuous improvement, learning from mistakes, and challenging myself to become better with every step.
+
+## PERSONAL PHILOSOPHY
+
+<table>
+<tr>
+<td align="center">
+
+*"Success in development is not about knowing everything; it's about never stopping the process of learning."*
+
+</td>
+</tr>
+</table>
+
+## THANK YOU FOR VISITING!
+
+<div align="center">
+
+I'm always excited to learn, create, share ideas, and grow alongside the developer community.
+
+### KEEP LEARNING. KEEP BUILDING. KEEP GROWING.
+
+**Made with dedication and passion for technology.**
+
 </div>
